@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+ <head>
+    <meta charset="UTF-18">
+    <meta name="viewport" content="width=device-width">
+    <title>Vizualizare Date</title>
+    <link rel="stylesheet" href="3_1087_BAICU_ALEXANDRA_PAULA.css">
+    
+
+
+
+ </head>
+ <body>
+    <h1>Vizualizare Date</h1>
+    
+    
+
+    <div id="pas1">
+      <h3>Pasul 1: Incarcati pagina cu date</h3>
+      <button id="load">Apasa pentru a incarca informatii</button>
+   </div>
+
+   <div id="container_generate">
+      <h3>Pasul 2: Alegeti ce doriti sa vizualizati</h3>
+      <p>Pentru optiunea 1, alegeti indicatorul si tara dorita pentru analiza</p>
+      <button id="btn_generare_analiza">Genereaza analiza grafica</button>
+      <p>Pentru opTiunea 2, alegeti anul dorit</p>
+      <button id="btn_bubble">Genereaza bubble chart</button>
+      <p>Pentru optiunea 3, alegeti anul dorit</p>
+      <button id="btn_tabel">Afiseaza tabel</button>
+   </div>
+    
+   <div id="filters">
+      <div id="container_indicator">
+         <fieldset id="fieldset_indicator"> 
+            <p>INDICATORI:</p>
+            <label>
+               <input type="radio" name="indicator" value="PIB">PIB
+            </label>
+ 
+            <label>
+               <input type="radio" name="indicator" value="SV">Speranta de viata
+            </label>
+
+            <label>
+               <input type="radio" name="indicator" value="POP">Populatie
+            </label>
+         </fieldset>
+      </div>
+
+      </div id="container_tara">
+          <fieldset id="fieldset_tara">
+            <p>TARA:</p>
+            <label>
+               <input type="radio" name="tara" value="BE">BELGIA
+            </label>
+
+            <label><input type="radio" name="tara" value="BG">BULGARIA </label>
+            <label><input type="radio" name="tara" value="CZ">CEHIA </label>
+            <label><input type="radio" name="tara" value="DK">DANEMARCA </label>
+            <label><input type="radio" name="tara" value="DE">GERMANIA </label>
+            <label><input type="radio" name="tara" value="EE">ESTONIA </label>
+            <label><input type="radio" name="tara" value="IE">IRLANDA </label>
+            <label><input type="radio" name="tara" value="EL">GRECIA </label>
+            <label><input type="radio" name="tara" value="ES">SPANIA </label>
+            <label><input type="radio" name="tara" value="FR">FRANTA </label>
+            <label><input type="radio" name="tara" value="HR">CROATIA </label>
+            <label><input type="radio" name="tara" value="IT">ITALIA </label>
+            <label><input type="radio" name="tara" value="CY">CIPRU </label>
+            <label><input type="radio" name="tara" value="LV">LETONIA </label>
+            <label><input type="radio" name="tara" value="LT">LITUANIA </label>
+            <label><input type="radio" name="tara" value="LU">LUXEMBURG </label>
+            <label><input type="radio" name="tara" value="HU">UNGARIA </label>
+            <label><input type="radio" name="tara" value="MT">MALTA </label>
+            <label><input type="radio" name="tara" value="NL">OLANDA </label>
+            <label><input type="radio" name="tara" value="AT">AUSTRIA </label>
+            <label><input type="radio" name="tara" value="PL">POLONIA </label>
+            <label><input type="radio" name="tara" value="PT">PORTUGALIA </label>
+            <label><input type="radio" name="tara" value="RO">ROMANIA </label>
+            <label><input type="radio" name="tara" value="SI">SLOVENIA </label>
+            <label><input type="radio" name="tara" value="SK">SLOVACIA </label>
+            <label><input type="radio" name="tara" value="FI">FINLANDA </label>
+            <label><input type="radio" name="tara" value="SE">SUEDIA </label>
+          </fieldset>
+      </div>
+
+      <div id="container_ani">
+           <fieldset id="fieldset_ani">
+            <p>AN: </p>
+            <label><input type="radio" name="an" value="2009">2009</label>
+            <label><input type="radio" name="an" value="2010">2010</label>
+            <label><input type="radio" name="an" value="2011">2011</label>
+            <label><input type="radio" name="an" value="2012">2012</label>
+            <label><input type="radio" name="an" value="2013">2013</label>
+            <label><input type="radio" name="an" value="2014">2014</label>
+            <label><input type="radio" name="an" value="2015">2015</label>
+            <label><input type="radio" name="an" value="2016">2016</label>
+            <label><input type="radio" name="an" value="2017">2017</label>
+            <label><input type="radio" name="an" value="2018">2018</label>
+            <label><input type="radio" name="an" value="2019">2019</label>
+            <label><input type="radio" name="an" value="2020">2020</label>
+            <label><input type="radio" name="an" value="2021">2021</label>
+            <label><input type="radio" name="an" value="2022">2022</label>
+            <label><input type="radio" name="an" value="2023">2023</label>
+
+           </fieldset>
+
+      </div>
+   </div>
+   
+  
+
+    <table id="tablecontainer">
+     
+      <tbody>
+
+      </tbody>
+    </table>
+
+
+<canvas id="bubbleChart" width="800" height="600" style="border: 1px solid #ccc;"></canvas>
+    <div id="chartcontainer">
+      <svg id="chart" width="800" height="600"  >
+         
+      </svg>
+    </div>
+
+   
+    
+   <div id="tooltip" style="position: absolute; display: none; background: white; border: 1px solid gray; padding: 5px; font-size: 12px; pointer-events: none;"></div>
+
+    <script src="3_1087_BAICU_ALEXANDRA_PAULA.js"></script>
+ </body>
+
+
+</html>
